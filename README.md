@@ -6,11 +6,11 @@
 
 Turn a messy folder of sounds into a named, finished kit.
 
-[![Latest version](https://img.shields.io/github/v/release/Joshwin7493/kitsmith-releases?label=version&color=f2662b)](https://github.com/Joshwin7493/kitsmith-releases/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Joshwin7493/kitsmith-releases/total?color=f2662b)](https://github.com/Joshwin7493/kitsmith-releases/releases)
+[![Latest version](https://img.shields.io/github/v/release/prodbyzeky/kitsmith-releases?label=version&color=f2662b)](https://github.com/prodbyzeky/kitsmith-releases/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/prodbyzeky/kitsmith-releases/total?color=f2662b)](https://github.com/prodbyzeky/kitsmith-releases/releases)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-f2662b)
 
-### [Download for Windows](https://github.com/Joshwin7493/kitsmith-releases/releases/latest)
+### [Download for Windows](https://github.com/prodbyzeky/kitsmith-releases/releases/latest)
 
 </div>
 
@@ -33,7 +33,7 @@ It works on copies, so **your original files are never changed**.
 
 ## Install
 
-1. Open the [latest release](https://github.com/Joshwin7493/kitsmith-releases/releases/latest) and download the file ending in **setup.exe**.
+1. Open the [latest release](https://github.com/prodbyzeky/kitsmith-releases/releases/latest) and download the file ending in **setup.exe**.
 2. Run it. A short guide shows you around the first time.
 
 **"Windows protected your PC"?** Windows shows this for apps without a paid certificate, and Kitsmith doesn't have one yet. If you downloaded it from this page, press **More info**, then **Run anyway**.
@@ -53,7 +53,7 @@ In Kitsmith, go to **Settings > About > Check for updates**. Your kits and setti
 
 ## Found a bug or have an idea?
 
-[Open an issue](https://github.com/Joshwin7493/kitsmith-releases/issues) and say what you did, what happened, and which version you have. You can find the version in **Settings > About**.
+[Open an issue](https://github.com/prodbyzeky/kitsmith-releases/issues) and say what you did, what happened, and which version you have. You can find the version in **Settings > About**.
 
 ---
 
